@@ -6,7 +6,7 @@ Arquivos do projeto:
 - adote.html
 - contato.html
 - style.css
-- pasta assets com as imagens SVG
+- pasta assets com as imagens
 
 Como executar:
 1. Abra a pasta do projeto.
